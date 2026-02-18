@@ -1,0 +1,15 @@
+# Ignore compiled executable files
+*.exe
+*.out
+*.o
+
+# Ignore backup files
+*~
+
+# Ignore temporary editor files (e.g., Vim, VS Code)
+*.swp
+.vscode/
+
+# Ignore object dump files
+*.obj
+
